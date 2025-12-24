@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+        <link href="https://fonts.googleapis.com/css2?family=Smythe&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <div class="container">
+            <header class="site-header">
+                <div class="header-container">
+                    <img src="./images/header.png" alt="Header Image" class="header-image">
+                    <div class="header-text">
+                        <div class="title">Jimmy’s Diner</div>
+                        <div class="subtitle">The best burgers and pizzas in town.</div>
+                    </div>
+                </div>
+            </header>
+
+            <section class="menu" id="menu"></section>
+            <section id="order" class="order hidden"></section>
+            <section id="thank-you" class="thank-you hidden">
+                Thanks, <span id="customer-name"></span>! Your order is on its way!
+            </section>
+        
+        </div>
+        
+        <script src="index.js" type="module"></script>
+
+        <div class="modal-overlay" id="modal-overlay">
+            <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+                <h2 id="modal-title" class="modal-title">Enter card details</h2>
+
+                <form id="pay-form" class="modal-form">
+                <input type="text" id="name" placeholder="Enter your name" required />
+                <input type="text" id="card" placeholder="Enter card number" required />
+                <input type="text" id="cvv" placeholder="Enter CVV" required />
+
+                <button type="submit" class="styled-btn">Pay</button>
+                </form>
+            </div>
+        </div>
+        
+    </body>
+</html>
